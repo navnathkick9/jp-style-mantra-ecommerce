@@ -1,0 +1,6 @@
+{
+  "name": "J P Style Mantra",
+  "description": "Premium watches and sunglasses store demo for J P Style Mantra located at Dehu Road, Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
